@@ -1,0 +1,272 @@
+
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#160F25">
+    <title>Dulat & Azamat PC Master</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body> 
+    ↑
+</>
+<header class="site-header">
+    <a href="#" class="logo-link">
+    <img src="logo.png" alt="Dulat & Azamat PC Master" class="site-logo">
+    </a>
+    <h2>Dulat & Azamat PC Master</h2>
+</header>
+<header class="header">
+    <a href="#" class="logo">
+        <span>DA</span> PC MASTER
+    </a>
+
+    <div class="header-right">
+        <button id="langBtn" onclick="toggleLanguage()">RU</button>
+        <button class="menu-btn" onclick="toggleMenu()">☰</button>
+    </div>
+
+    <nav id="navigation">
+        <a href="#home" data-kz="Басты бет" data-ru="Главная">Басты бет</a>
+        <a href="#services" data-kz="Қызметтер" data-ru="Услуги">Қызметтер</a>
+        <a href="#calculator" data-kz="Калькулятор" data-ru="Калькулятор">Калькулятор</a>
+        <a href="#contact" data-kz="Байланыс" data-ru="Контакты">Байланыс</a>
+      <a href="#about">О нас</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+</header>
+
+<main>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="tag">COMPUTER REPAIR SERVICE</span>
+        <h1 data-kz="Компьютеріңізге кәсіби көмек"
+            data-ru="Профессиональная помощь вашему компьютеру">
+            Компьютеріңізге кәсіби көмек
+        </h1>
+        <p data-kz="Компьютер жөндеу, Windows орнату және техникалық қызмет көрсету."
+           data-ru="Ремонт компьютеров, установка Windows и техническое обслуживание.">
+            Компьютер жөндеу, Windows орнату және техникалық қызмет көрсету.
+        </p>
+        <a href="#services" class="main-btn"
+           data-kz="Қызметтерді көру"
+           data-ru="Посмотреть услуги">Қызметтерді көру</a>
+    </div>
+    <div class="hero-icon">💻</div>
+</section>
+
+<section class="section" id="services">
+    <div class="section-title">
+        <span>OUR SERVICES</span>
+        <h2 data-kz="Біздің қызметтер" data-ru="Наши услуги">Біздің қызметтер</h2>
+    </div>
+
+    <div class="services-grid">
+        <article class="service-card">
+            <div class="service-icon">🖥️</div>
+            <h3 data-kz="Windows орнату" data-ru="Установка Windows">Windows орнату</h3>
+            <p data-kz="Операциялық жүйені орнату және баптау."
+               data-ru="Установка и настройка операционной системы.">
+               Операциялық жүйені орнату және баптау.
+            </p>
+            <strong>от 5 000 ₸</strong>
+        </article>
+
+        <article class="service-card">
+            <div class="service-icon">🧹</div>
+            <h3 data-kz="Компьютер тазалау" data-ru="Чистка компьютера">Компьютер тазалау</h3>
+            <p data-kz="Шаңнан тазалау және салқындату жүйесін тексеру."
+               data-ru="Очистка от пыли и проверка системы охлаждения.">
+               Шаңнан тазалау және салқындату жүйесін тексеру.
+            </p>
+            <strong>от 4 000 ₸</strong>
+        </article>
+
+        <article class="service-card">
+            <div class="service-icon">🛡️</div>
+            <h3 data-kz="Вирус жою" data-ru="Удаление вирусов">Вирус жою</h3>
+            <p data-kz="Зиянды бағдарламаларды анықтау және жою."
+               data-ru="Обнаружение и удаление вредоносных программ.">
+               Зиянды бағдарламаларды анықтау және жою.
+            </p>
+            <strong>от 3 000 ₸</strong>
+        </article>
+
+        <article class="service-card">
+            <div class="service-icon">⚙️</div>
+            <h3 data-kz="Компьютер диагностикасы" data-ru="Диагностика компьютера">Компьютер диагностикасы</h3>
+            <p data-kz="Компьютердің жұмысын тексеру."
+               data-ru="Проверка состояния и работы компьютера.">
+               Компьютердің жұмысын тексеру.
+            </p>
+            <strong>от 2 000 ₸</strong>
+        </article>
+    </div>
+</section>
+
+<section class="section calculator" id="calculator">
+    <div class="section-title">
+        <span>PRICE CALCULATOR</span>
+        <h2 data-kz="Жөндеу құнын есептеу"
+            data-ru="Расчёт стоимости ремонта">Жөндеу құнын есептеу</h2>
+    </div>
+
+    <div class="calculator-box">
+        <label data-kz="Қызметті таңдаңыз" data-ru="Выберите услугу">
+            Қызметті таңдаңыз
+        </label>
+
+        <select id="serviceSelect">
+            <option value="5000" data-kz="Windows орнату" data-ru="Установка Windows">Windows орнату</option>
+            <option value="4000" data-kz="Компьютер тазалау" data-ru="Чистка компьютера">Компьютер тазалау</option>
+            <option value="3000" data-kz="Вирус жою" data-ru="Удаление вирусов">Вирус жою</option>
+            <option value="2000" data-kz="Диагностика" data-ru="Диагностика">Диагностика</option>
+        </select>
+
+        <div class="price-result">
+            <span data-kz="Жалпы құны:" data-ru="Итоговая стоимость:">Жалпы құны:</span>
+            <strong id="price">5 000 ₸</strong>
+        </div>
+
+        <button class="main-btn" onclick="calculatePrice()"
+            data-kz="Есептеу" data-ru="Рассчитать">Есептеу</button>
+    </div>
+</section>
+
+<section class="section contact" id="contact">
+    <div class="section-title">
+        <span>CONTACT US</span>
+        <h2 data-kz="Бізбен байланыс" data-ru="Связаться с нами">Бізбен байланыс</h2>
+    </div>
+    <p data-kz="Компьютеріңізге көмек керек пе? NovaBot сізге көмектеседі."
+       data-ru="Нужна помощь с компьютером? NovaBot поможет вам.">
+       Компьютеріңізге көмек керек пе? NovaBot сізге көмектеседі.
+    </p>
+</section>
+</main>
+
+<!-- NOVABOT -->
+<button class="chat-button" onclick="toggleChat()">✦</button>
+
+<div class="chat-box" id="chatBox">
+    <div class="chat-header">
+        <div>
+            <strong>✦ NovaBot</strong>
+            <small>AI Assistant</small>
+        </div>
+        <button onclick="toggleChat()">×</button>
+    </div>
+
+    <div class="chat-messages" id="chatMessages">
+        <div class="bot-message" id="welcomeMessage">
+            Сәлем! Мен NovaBot көмекшісімін. Қандай көмек керек?
+        </div>
+    </div>
+
+    <div class="chat-input">
+        <input id="chatInput" type="text"
+               placeholder="Сұрағыңызды жазыңыз..."
+               onkeydown="if(event.key==='Enter') sendMessage()">
+        <button onclick="sendMessage()">➤</button>
+    </div>
+</div>
+
+<footer> <section class="about-section" id="about">
+    <div class="section-title">
+        <span>О НАШЕЙ КОМАНДЕ</span>
+        <h2>О нас</h2>
+        <p>
+            Dulat & Azamat PC Master — сервис по обслуживанию
+            и ремонту компьютеров.
+        </p>
+    </div>
+
+    <div class="service-card">
+        <h3>Наша цель</h3>
+        <p>
+            Помогать клиентам решать проблемы с компьютерами,
+            обеспечивать качественное обслуживание и доступные цены.
+        </p>
+    </div>
+
+    <div class="service-card">
+        <h3>Наши преимущества</h3>
+        <p>
+            Качественная работа, внимательное отношение к клиентам
+            и индивидуальный подход к каждому заказу.
+        </p>
+    </div>
+</section>
+<section id="order" class="order-section">
+    <div class="section-title">
+        <span>ЗАКАЗ РЕМОНТА</span>
+        <h2>Оставить заявку</h2>
+        <p>Заполните форму, и мы свяжемся с вами.</p>
+    </div>
+
+    <form id="orderForm" class="order-form">
+        <input type="text" id="clientName"
+            placeholder="Ваше имя" required>
+
+        <input type="tel" id="clientPhone"
+            placeholder="Номер телефона" required>
+
+        <select id="orderService" required>
+            <option value="">Выберите услугу</option>
+            <option value="Установка Windows">Установка Windows</option>
+            <option value="Чистка компьютера">Чистка компьютера</option>
+            <option value="Удаление вирусов">Удаление вирусов</option>
+            <option value="Диагностика">Диагностика</option>
+        </select>
+
+        <button type="submit">Отправить заявку</button>
+    </form>
+
+    <p id="orderMessage"></p>
+</section>
+
+    <h3>Dulat & Azamat PC Master</h3>
+    <p>© 2026. All rights reserved.</p>
+    <p>Powered by NovaBot</p>
+</footer><section class="contact-section" id="contacts">
+    <div class="section-title">
+        <span>СВЯЗЬ С НАМИ</span>
+        <h2>Контакты</h2>
+        <p>Мы готовы помочь с ремонтом вашего компьютера.</p>
+    </div>
+
+    <div class="service-card">
+        <h3>Телефон</h3>
+        <p>
+            <a href="tel:+77051178966">
+                +7 705 117 89 66
+            </a>
+        </p>
+
+        <h3>График работы</h3>
+        <p>Понедельник – суббота: 09:00–18:00</p>
+        <p>Воскресенье: выходной</p>
+    </div>
+</section>
+<section id="admin" class="admin-section">
+    <h2>Панель администратора</h2>
+    <p>Управление заявками клиентов</p>
+
+    <button onclick="showOrders()">
+        Посмотреть заявки
+    </button>
+
+    <button onclick="clearOrders()">
+        Очистить все заявки
+    </button>
+
+    <div id="ordersList"></div>
+</section>
+
+
+<script src="script.js"></script>
+</body> <button id="topBtn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">
+    ↑
+</button>
+</html>
